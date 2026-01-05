@@ -1,0 +1,7 @@
+node_modules/
+database.sqlite
+.history/
+
+.idea
+.devcontainer
+.vscode
